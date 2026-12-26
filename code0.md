@@ -35,7 +35,7 @@ I used the Code0 VS Code extension, with Copilot as the AI provider, to understa
 
 **Verification:** I ran the scheduler tests with the fix and the new test on its copy of the project - all passed.
 
-![Fixing-cutoff review](img/fixing-cutoff.png)
+![Fixing-cutoff review](img/cutoff-fix.png)
 
 ## 4. Question API review
 
@@ -46,7 +46,7 @@ I used the Code0 VS Code extension, with Copilot as the AI provider, to understa
 
 **Verification:** I sent a null body and received 400, not 500, so Code0's claim was incorrect, No code change done.
 
-![API review](img/express_api.png)
+![API review](img/express api.png)
 
 ## 5. MongoDB review
 
@@ -57,7 +57,7 @@ I used the Code0 VS Code extension, with Copilot as the AI provider, to understa
 
 **Verification:** I checked the code, signup looks up the email before creating the user, and duplicate-key errors are not yet handled.
 
-![MongoDB review](img/mongoDB_integration.png)
+![MongoDB review](img/mongoDB integration.png)
 
 ## 6. Test review
 
@@ -68,7 +68,7 @@ I used the Code0 VS Code extension, with Copilot as the AI provider, to understa
 
 **Verification:** I checked api.test.js, signup is used to set up tests, but invalid signup and wrong-password cases are not tested.
 
-![Test review](img/test_coverage.png)
+![Test review](img/test coverage.png)
 
 ## Takeaway
 
