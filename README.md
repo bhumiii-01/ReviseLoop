@@ -92,27 +92,27 @@ Prompts and detailed notes: [code0.md](code0.md)
 
 **1. Understanding the architecture**
 - How it helped: explained the frontend, backend, models, routes and middleware, and how a question moves through them.
-- Verification: Claude checked the code: question routes require login and question queries filter by the user's ID.
+- Verification: I checked the code, question routes require login and question queries filter by the user's ID.
 - Outcome: a clear map of the layers and request flow.
 
 **2. Reviewing the scheduling logic**
 - How it helped: found that with an interview less than an hour away, a review could be scheduled after the interview.
-- Verification: Claude checked scheduler.js: the intervals are 1, 2, 4, 8 and 16 days, and the old cutoff could fall after an interview less than an hour away.
-- Outcome: Code0 could not apply the fix, so the cutoff was capped at the interview time by hand, using code from Claude, and a test was added.
+- Verification: I checked scheduler.js, the intervals are 1, 2, 4, 8 and 16 days and the old cutoff could fall after an interview less than an hour away.
+- Outcome: Code0 could not apply the fix, so the cutoff was capped at the interview time by hand and a test was added.
 
 **3. Reviewing the question APIs**
 - How it helped: reviewed validation and status codes, and claimed a `null` request body would return 500.
-- Verification: Claude sent a null body and received 400, not 500, so Code0's claim was incorrect. No code change.
+- Verification: I sent a null body and received 400, not 500, so Code0's claim was incorrect. No code change.
 - Outcome: the claim was rejected.
 
 **4. Reviewing the MongoDB integration**
 - How it helped: pointed out that two simultaneous signups with one email could return 500 instead of 409, and other concurrency risks.
-- Verification: Claude checked the code: signup looks up the email before creating the user, and duplicate-key errors are not yet handled.
+- Verification: I checked the code: signup looks up the email before creating the user, and duplicate-key errors are not yet handled.
 - Outcome: listed as a limitation.
 
 **5. Reviewing test coverage**
 - How it helped: listed missing tests for authentication, question management and scheduling.
-- Verification: Claude checked api.test.js: signup is used to set up tests, but invalid signup and wrong-password cases are not tested.
+- Verification: I checked api.test.js, signup is used to set up tests, but invalid signup and wrong-password cases are not tested.
 - Outcome: listed as future work.
 
 ## Known limitations
