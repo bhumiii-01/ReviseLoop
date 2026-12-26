@@ -76,10 +76,10 @@ Run `npm test` inside `server` and inside `client`. The tests cover scheduling r
 
 ## Screenshots
 
+![Login](img/login.png)
 ![Dashboard](img/dashboard.png)
 ![Dark mode](img/dark.png)
 ![Mock interview](img/mock.png)
-![Login](img/login.png)
 
 ## AI experience
 
